@@ -1,0 +1,29 @@
+UDVT-MetricAffine-Vacuum-Cosmology/
+│
+├── README.md
+├── LICENSE
+├── docs/
+│   ├── overview.md
+│   ├── theory_outline.md
+│   └── references.bib
+│
+├── src/
+│   ├── action_functional.tex
+│   ├── field_equations.tex
+│   ├── stability_analysis.tex
+│   └── cosmology_sector.tex
+│
+├── simulations/
+│   ├── cosmology_fit.ipynb
+│   ├── gw_constraints.ipynb
+│   └── perturbations.py
+│
+├── datasets/
+│   ├── planck2018_parameters.csv
+│   ├── gw170817_constraints.json
+│   └── hubble_tension_data.csv
+│
+└── tests/
+    ├── test_field_equations.py
+    ├── test_stability.py
+    └── test_cosmology.py
