@@ -1,4 +1,4 @@
-# Unified Dynamic Vacuum Theory (UDVT) v3.0
+# Unified Dynamic Vacuum Theory (UDVT) v4.0
 **A Computational Suite for Variable Speed of Light (VSL) and Vacuum Density Evolution**
 ---
 
